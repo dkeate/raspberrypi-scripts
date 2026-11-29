@@ -10,7 +10,3 @@ docker run -d -p 8000:8000 -p 9443:9443 --name portainer \
 
 # prune system
 docker image prune -f
-
-# list all containers
-docker container ps
-sleep 5
